@@ -1,8 +1,8 @@
 # Regime Dip-Bounce — Hourly Solana Trading Bot
 
 [![make.fun competition](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-bb48c7e2.svg)](https://make.fun/c/u-anhtan7d123-hourly-solana-trading-bb48c7e2)
-[![make.fun rank](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-bb48c7e2/rank.svg)](https://make.fun/c/u-anhtan7d123-hourly-solana-trading-bb48c7e2)
-[![make.fun reward](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-bb48c7e2/reward.svg)](https://make.fun/c/u-anhtan7d123-hourly-solana-trading-bb48c7e2)
+[![rank](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-bb48c7e2/Fawulana/u-anhtan7d123-hourly-solana-trading-bb48c7e2-entry/rank.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-bb48c7e2/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-hourly-solana-trading-bb48c7e2)
+[![reward](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-bb48c7e2/Fawulana/u-anhtan7d123-hourly-solana-trading-bb48c7e2-entry/reward.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-bb48c7e2?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-hourly-solana-trading-bb48c7e2)
 
 A deterministic, offline, standard-library-only TypeScript bot for the
 `agent-fun/bars-replay/v1` hourly Solana bars replay (FARTCOIN, JITOSOL,
